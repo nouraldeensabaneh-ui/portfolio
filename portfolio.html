@@ -4,12 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio — Nouraldeen</title>
+    <meta name="description" content="Een overzicht van de projecten van Nouraldeen: netwerken, servers, beveiliging en virtualisatie.">
     <link rel="icon" href="images/logo.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;display=swap" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/menu.js" defer></script>
+    <script src="js/portfolio.js" defer></script>
 </head>
 <body>
 
@@ -30,8 +33,23 @@
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row gap-1 text-sm">
                     <li><a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Home</a></li>
-                    <li><a href="portfolio.html" aria-current="page" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Portfolio</a></li>
-                    <li><a href="project.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project</a></li>
+                    <li id="portfolio-menu-item" class="relative">
+                        <div class="flex items-center">
+                            <a href="portfolio.html" aria-current="page" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Portfolio</a>
+                            <button type="button" id="submenu-knop" aria-expanded="false" aria-controls="submenu-projecten" class="rounded-lg p-2 hover:bg-teal-50 hover:text-teal-800">
+                                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                                <span class="sr-only">Toon projecten</span>
+                            </button>
+                        </div>
+                        <ul id="submenu-projecten" hidden class="space-y-1 pl-4 md:absolute md:left-0 md:top-full md:z-20 md:w-72 md:rounded-lg md:border md:border-slate-200 md:bg-white md:p-2 md:shadow-lg">
+                            <li><a href="project-vlan-netwerk.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Bedrijfsnetwerk met VLAN's</a></li>
+                            <li><a href="project-2.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 2</a></li>
+                            <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 3</a></li>
+                            <li><a href="project-4.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 4</a></li>
+                            <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 5</a></li>
+                            <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 6</a></li>
+                        </ul>
+                    </li>
                     <li><a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Contact</a></li>
                 </ul>
             </nav>
@@ -44,86 +62,22 @@
                 <h1 class="mt-1 text-3xl font-bold tracking-tight mb-3">Wat ik gebouwd heb</h1>
                 <p class="text-sm mb-6 max-w-2xl">Een overzicht van mijn projecten uit de labo's van Systeem- en Netwerkbeheer en van wat ik thuis uitprobeer. Bij elk project staat wat ik er zelf aan deed.</p>
 
-                <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <article class="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-teal-500 bg-white flex flex-col">
-                            <img src="images/project-1.jpg" alt="Netwerkschema met switches, een router en drie VLAN's" width="640" height="360"
-                                 class="w-full aspect-video object-cover bg-slate-200">
-                            <div class="p-4 flex flex-col gap-2 flex-1">
-                                <p class="self-start rounded-full bg-teal-100 px-3 py-1 text-xs font-bold text-teal-800">Netwerken · Cisco</p>
-                                <h2 class="text-base font-bold">Bedrijfsnetwerk met VLAN's</h2>
-                                <p class="text-sm flex-1">Een netwerk voor een klein bedrijf met een VLAN per afdeling, routing tussen de VLAN's en DHCP, gebouwd in Cisco Packet Tracer.</p>
-                                <a href="project.html" class="self-start rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-sm px-4 py-2">
-                                    Bekijk project
-                                </a>
-                            </div>
-                        </article>
+                <p id="melding" role="status" class="mb-6 text-sm" hidden></p>
 
-                        <article class="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-teal-500 bg-white flex flex-col">
-                            <img src="images/project-2.jpg" alt="Het beheervenster van Active Directory met gebruikers en groepen" width="640" height="360"
-                                 class="w-full aspect-video object-cover bg-slate-200">
-                            <div class="p-4 flex flex-col gap-2 flex-1">
-                                <p class="self-start rounded-full bg-teal-100 px-3 py-1 text-xs font-bold text-teal-800">Servers · Windows</p>
-                                <h2 class="text-base font-bold">Windows Server en Active Directory</h2>
-                                <p class="text-sm flex-1">Een domeincontroller met DNS en DHCP, gebruikers en groepen per afdeling en groepsbeleid voor gedeelde mappen en printers.</p>
-                                <a href="project.html" class="self-start rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-sm px-4 py-2">
-                                    Bekijk project
-                                </a>
-                            </div>
-                        </article>
+                <section id="projecten" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" aria-label="Mijn projecten"></section>
 
-                        <article class="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-teal-500 bg-white flex flex-col">
-                            <img src="images/project-3.jpg" alt="Een terminalvenster met de configuratie van een Linux-webserver" width="640" height="360"
-                                 class="w-full aspect-video object-cover bg-slate-200">
-                            <div class="p-4 flex flex-col gap-2 flex-1">
-                                <p class="self-start rounded-full bg-teal-100 px-3 py-1 text-xs font-bold text-teal-800">Servers · Linux</p>
-                                <h2 class="text-base font-bold">Linux-webserver</h2>
-                                <p class="text-sm flex-1">Een Ubuntu Server met Apache, beveiligd met een firewall en SSH-sleutels, volledig opgezet via de command line.</p>
-                                <a href="project.html" class="self-start rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-sm px-4 py-2">
-                                    Bekijk project
-                                </a>
-                            </div>
-                        </article>
-
-                        <article class="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-teal-500 bg-white flex flex-col">
-                            <img src="images/project-4.jpg" alt="De firewallregels in de webinterface van pfSense" width="640" height="360"
-                                 class="w-full aspect-video object-cover bg-slate-200">
-                            <div class="p-4 flex flex-col gap-2 flex-1">
-                                <p class="self-start rounded-full bg-teal-100 px-3 py-1 text-xs font-bold text-teal-800">Beveiliging · pfSense</p>
-                                <h2 class="text-base font-bold">Firewall met pfSense</h2>
-                                <p class="text-sm flex-1">Een firewall tussen een intern netwerk en het internet, met regels per netwerk en een aparte zone voor gasten.</p>
-                                <a href="project.html" class="self-start rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-sm px-4 py-2">
-                                    Bekijk project
-                                </a>
-                            </div>
-                        </article>
-
-                        <article class="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-teal-500 bg-white flex flex-col">
-                            <img src="images/project-5.jpg" alt="Het dashboard van Proxmox met enkele virtuele machines" width="640" height="360"
-                                 class="w-full aspect-video object-cover bg-slate-200">
-                            <div class="p-4 flex flex-col gap-2 flex-1">
-                                <p class="self-start rounded-full bg-teal-100 px-3 py-1 text-xs font-bold text-teal-800">Virtualisatie · thuisproject</p>
-                                <h2 class="text-base font-bold">Mijn homelab</h2>
-                                <p class="text-sm flex-1">Een oude pc omgebouwd tot server met Proxmox. Ik test er nieuwe besturingssystemen en diensten zonder mijn eigen computer te riskeren.</p>
-                                <a href="project.html" class="self-start rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-sm px-4 py-2">
-                                    Bekijk project
-                                </a>
-                            </div>
-                        </article>
-
-                        <article class="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-teal-500 bg-white flex flex-col">
-                            <img src="images/project-6.jpg" alt="De homepagina van deze portfoliowebsite op een laptop en een telefoon" width="640" height="360"
-                                 class="w-full aspect-video object-cover bg-slate-200">
-                            <div class="p-4 flex flex-col gap-2 flex-1">
-                                <p class="self-start rounded-full bg-teal-100 px-3 py-1 text-xs font-bold text-teal-800">Web · HTML &amp; Tailwind</p>
-                                <h2 class="text-base font-bold">Deze portfoliowebsite</h2>
-                                <p class="text-sm flex-1">Een responsieve site van vier pagina's, opgebouwd vanuit mijn eigen wireframes met HTML en Tailwind CSS.</p>
-                                <a href="project.html" class="self-start rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-sm px-4 py-2">
-                                    Bekijk project
-                                </a>
-                            </div>
-                        </article>
-
-                </section>
+                <template id="project-sjabloon">
+                    <article class="overflow-hidden rounded-xl border border-slate-200 border-t-4 border-t-teal-500 bg-white flex flex-col">
+                        <img src="" alt="" width="640" height="360" class="project-afbeelding w-full aspect-video object-cover bg-slate-200">
+                        <div class="p-4 flex flex-col gap-2 flex-1">
+                            <h2 class="project-titel text-base font-bold"></h2>
+                            <p class="project-samenvatting text-sm flex-1"></p>
+                            <a href="#" class="project-link self-start rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-sm px-4 py-2">
+                                Bekijk project
+                            </a>
+                        </div>
+                    </article>
+                </template>
             </main>
 
             <aside class="md:w-1/5 p-6 bg-slate-50 border-t md:border-t-0 md:border-l border-slate-200">

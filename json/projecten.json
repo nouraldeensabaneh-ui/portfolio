@@ -1,0 +1,44 @@
+[
+    {
+        "titel": "Bedrijfsnetwerk met VLAN's",
+        "samenvatting": "Een netwerk voor een klein bedrijf met een VLAN per afdeling, routing tussen de VLAN's en DHCP, gebouwd in Cisco Packet Tracer.",
+        "afbeelding": "images/project-1.jpg",
+        "alt": "Netwerkschema met switches, een router en drie VLAN's",
+        "link": "project-vlan-netwerk.html"
+    },
+    {
+        "titel": "Project 2",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/binnenkort.svg",
+        "alt": "Afbeelding komt binnenkort",
+        "link": "project-2.html"
+    },
+    {
+        "titel": "Project 3",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/binnenkort.svg",
+        "alt": "Afbeelding komt binnenkort",
+        "link": "project-3.html"
+    },
+    {
+        "titel": "Project 4",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/binnenkort.svg",
+        "alt": "Afbeelding komt binnenkort",
+        "link": "project-4.html"
+    },
+    {
+        "titel": "Project 5",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/binnenkort.svg",
+        "alt": "Afbeelding komt binnenkort",
+        "link": "project-5.html"
+    },
+    {
+        "titel": "Project 6",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/binnenkort.svg",
+        "alt": "Afbeelding komt binnenkort",
+        "link": "project-6.html"
+    }
+]

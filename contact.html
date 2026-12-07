@@ -4,12 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact — Nouraldeen</title>
+    <meta name="description" content="Neem contact op met Nouraldeen voor een stageplaats of een vraag over een van de projecten.">
     <link rel="icon" href="images/logo.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;display=swap" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+    <script src="js/menu.js" defer></script>
+    <script src="js/contact-kaart.js" defer></script>
 </head>
 <body>
 
@@ -30,8 +35,23 @@
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row gap-1 text-sm">
                     <li><a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Home</a></li>
-                    <li><a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Portfolio</a></li>
-                    <li><a href="project.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project</a></li>
+                    <li id="portfolio-menu-item" class="relative">
+                        <div class="flex items-center">
+                            <a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Portfolio</a>
+                            <button type="button" id="submenu-knop" aria-expanded="false" aria-controls="submenu-projecten" class="rounded-lg p-2 hover:bg-teal-50 hover:text-teal-800">
+                                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                                <span class="sr-only">Toon projecten</span>
+                            </button>
+                        </div>
+                        <ul id="submenu-projecten" hidden class="space-y-1 pl-4 md:absolute md:left-0 md:top-full md:z-20 md:w-72 md:rounded-lg md:border md:border-slate-200 md:bg-white md:p-2 md:shadow-lg">
+                            <li><a href="project-vlan-netwerk.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Bedrijfsnetwerk met VLAN's</a></li>
+                            <li><a href="project-2.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 2</a></li>
+                            <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 3</a></li>
+                            <li><a href="project-4.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 4</a></li>
+                            <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 5</a></li>
+                            <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 6</a></li>
+                        </ul>
+                    </li>
                     <li><a href="contact.html" aria-current="page" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Contact</a></li>
                 </ul>
             </nav>
@@ -45,7 +65,7 @@
             <section aria-labelledby="formulier-titel" class="max-w-2xl rounded-xl border border-teal-100 bg-teal-50/50 p-6">
                 <h2 id="formulier-titel" class="text-xl font-bold tracking-tight mb-4">Stuur me een bericht</h2>
 
-                <form action="#" method="get" class="space-y-6">
+                <form name="contact" method="POST" data-netlify="true" class="space-y-6">
 
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div>
@@ -132,6 +152,12 @@
                             </a>
                         </li>
                     </ul>
+            </section>
+
+            <section aria-labelledby="kaart-titel" class="mt-12 pt-8 border-t border-slate-200 max-w-2xl">
+                <h2 id="kaart-titel" class="text-xl font-bold tracking-tight mb-4">Waar vind je mij?</h2>
+                <div id="kaart" role="region" aria-label="Kaart met een speld op AP Hogeschool, campus Ellermanstraat in Antwerpen" class="isolate h-80 w-full rounded-xl border border-slate-200"></div>
+                <p class="mt-2 text-xs text-slate-500">Ik studeer aan AP Hogeschool, campus Ellermanstraat 33 in Antwerpen.</p>
             </section>
         </main>
 
