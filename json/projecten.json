@@ -2,8 +2,8 @@
     {
         "titel": "Bedrijfsnetwerk met VLAN's",
         "samenvatting": "Een netwerk voor een klein bedrijf met een VLAN per afdeling, routing tussen de VLAN's en DHCP, gebouwd in Cisco Packet Tracer.",
-        "afbeelding": "images/project-1.jpg",
-        "alt": "Netwerkschema met switches, een router en drie VLAN's",
+        "afbeelding": "images/project-1.png",
+        "alt": "Netwerkschema met een router, twee switches en drie VLAN's voor administratie, verkoop en gasten",
         "link": "project-vlan-netwerk.html"
     },
     {
