@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project 4 — Nouraldeen</title>
-    <meta name="description" content="Project 4 van Nouraldeen. De nieuwste projecten komen weldra online.">
+    <title>Deze portfoliowebsite — Nouraldeen</title>
+    <meta name="description" content="Hoe ik deze portfoliowebsite bouwde met HTML, Tailwind CSS en JavaScript, en ze online zette met Git, GitHub en Netlify.">
     <link rel="icon" href="images/logo.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,9 +42,9 @@
                         </div>
                         <ul id="submenu-projecten" hidden class="space-y-1 pl-4 md:absolute md:left-0 md:top-full md:z-20 md:w-72 md:rounded-lg md:border md:border-slate-200 md:bg-white md:p-2 md:shadow-lg">
                             <li><a href="project-vlan-netwerk.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Bedrijfsnetwerk met VLAN's</a></li>
-                            <li><a href="project-2.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 2</a></li>
-                            <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 3</a></li>
-                            <li><a href="project-4.html" aria-current="page" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 4</a></li>
+                            <li><a href="project-2.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Windows Server-omgeving</a></li>
+                            <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Gestructureerde bekabeling</a></li>
+                            <li><a href="project-4.html" aria-current="page" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Deze portfoliowebsite</a></li>
                             <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 5</a></li>
                             <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 6</a></li>
                         </ul>
@@ -54,15 +54,83 @@
             </nav>
         </header>
 
-        <main id="inhoud" class="flex-1 bg-white p-6">
-            <a href="portfolio.html" class="inline-flex items-center gap-2 text-sm underline hover:text-teal-700">
-                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
-                Terug naar het portfolio
-            </a>
+        <div class="flex flex-col md:flex-row flex-1 bg-white">
 
-            <h1 class="mt-6 text-3xl font-bold tracking-tight">Project 4</h1>
-            <p class="mt-3 text-sm max-w-2xl leading-relaxed">De nieuwste projecten komen weldra online.</p>
-        </main>
+            <main id="inhoud" class="flex-1 p-6">
+                <a href="portfolio.html" class="inline-flex items-center gap-2 text-sm underline hover:text-teal-700">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+                    Terug naar het portfolio
+                </a>
+
+                <p class="mt-6 w-fit rounded-full bg-teal-100 px-3 py-1 text-xs font-bold text-teal-800">Web · HTML en Tailwind</p>
+                <h1 class="mt-2 text-3xl font-bold tracking-tight">Deze portfoliowebsite</h1>
+                <p class="mt-3 text-sm max-w-2xl leading-relaxed">Deze website is zelf ook een project. Voor het vak Webtechnologie bouwde ik een portfolio met een startpagina, een overzicht van mijn projecten, een pagina per project en een contactpagina. Daarna zette ik de site online, zodat iedereen ze kan bekijken.</p>
+
+                <figure class="mt-6 max-w-3xl">
+                    <img src="images/project-4.png" alt="De startpagina van deze portfoliowebsite in een browservenster, naast de gebruikte technieken: HTML, Tailwind CSS, JavaScript, JSON, Git en GitHub, en Netlify" width="1200" height="675"
+                         class="w-full h-auto rounded-xl bg-slate-200 border border-slate-200">
+                    <figcaption class="mt-2 text-xs text-slate-500">De startpagina en de technieken waarmee ik de site bouwde.</figcaption>
+                </figure>
+
+                <section class="mt-8 max-w-2xl">
+                    <h2 class="text-xl font-bold tracking-tight mb-3">Wat ik maakte</h2>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex gap-3">
+                            <svg aria-hidden="true" class="shrink-0 text-teal-700" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                            <span>Pagina's in semantische HTML, opgemaakt met Tailwind CSS en responsief voor gsm, tablet en computer.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <svg aria-hidden="true" class="shrink-0 text-teal-700" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                            <span>Een overzicht van mijn projecten dat met JavaScript uit een JSON-bestand geladen wordt, en een submenu met alle projecten.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <svg aria-hidden="true" class="shrink-0 text-teal-700" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                            <span>Een contactpagina met een formulier dat via Netlify Forms werkt, en een kaart met Leaflet en OpenStreetMap.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <svg aria-hidden="true" class="shrink-0 text-teal-700" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                            <span>Een overstap van de Tailwind-CDN naar de Tailwind CLI, zodat de site alleen de CSS laadt die hij echt gebruikt.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <svg aria-hidden="true" class="shrink-0 text-teal-700" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                            <span>Versiebeheer met Git en GitHub, en publicatie op GitHub Pages en Netlify.</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="mt-8 max-w-2xl rounded-xl border border-amber-200 bg-amber-50 p-6">
+                    <h2 class="text-xl font-bold tracking-tight mb-3">Wat ik leerde</h2>
+                    <p class="text-sm leading-relaxed">Een site die op je eigen laptop werkt, werkt nog niet altijd online. Ik leerde letten op relatieve paden, op hoofdletters in bestandsnamen en op het verschil tussen een commit en een sync. Met Git kan ik nu ook altijd terug naar een vorige versie.</p>
+                </section>
+            </main>
+
+            <aside class="md:w-1/4 p-6 bg-slate-50 border-t md:border-t-0 md:border-l border-slate-200">
+                <section class="mb-6">
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">Projectinfo</h2>
+                    <dl class="text-sm space-y-2">
+                        <div>
+                            <dt class="font-bold">Soort</dt>
+                            <dd>Vakopdracht</dd>
+                        </div>
+                        <div>
+                            <dt class="font-bold">Jaar</dt>
+                            <dd>2026</dd>
+                        </div>
+                    </dl>
+                </section>
+                <section>
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">Technologieën</h2>
+                    <ul class="list-disc list-inside marker:text-teal-600 text-sm space-y-1">
+                        <li>HTML</li>
+                        <li>Tailwind CSS</li>
+                        <li>JavaScript</li>
+                        <li>Git en GitHub</li>
+                        <li>Netlify</li>
+                    </ul>
+                </section>
+            </aside>
+
+        </div>
 
         <footer class="flex flex-col sm:flex-row items-center justify-between gap-2 px-6 py-4 bg-slate-900 text-xs text-slate-300">
             <p>© 2026 Nouraldeen</p>

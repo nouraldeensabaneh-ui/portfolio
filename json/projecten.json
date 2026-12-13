@@ -7,24 +7,24 @@
         "link": "project-vlan-netwerk.html"
     },
     {
-        "titel": "Project 2",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "images/binnenkort.svg",
-        "alt": "Afbeelding komt binnenkort",
+        "titel": "Windows Server-omgeving",
+        "samenvatting": "Een server met Windows Server 2025 en twee Windows 11-clients in VMware Workstation, in een eigen subnet.",
+        "afbeelding": "images/project-2.png",
+        "alt": "Een server en twee clients in een virtueel netwerk in VMware",
         "link": "project-2.html"
     },
     {
-        "titel": "Project 3",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "images/binnenkort.svg",
-        "alt": "Afbeelding komt binnenkort",
+        "titel": "Gestructureerde bekabeling voor Webwiz",
+        "samenvatting": "Een bekabelingsplan voor een fictief bedrijf: van elke werkplek naar een centrale netwerkkast met patchpanelen.",
+        "afbeelding": "images/project-3.png",
+        "alt": "Een netwerkkast met patchpanelen en switches, met kabels naar de werkplekken",
         "link": "project-3.html"
     },
     {
-        "titel": "Project 4",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "images/binnenkort.svg",
-        "alt": "Afbeelding komt binnenkort",
+        "titel": "Deze portfoliowebsite",
+        "samenvatting": "Mijn portfolio in HTML, Tailwind CSS en JavaScript, online gezet met Git, GitHub en Netlify.",
+        "afbeelding": "images/project-4.png",
+        "alt": "De startpagina van deze website in een browservenster",
         "link": "project-4.html"
     },
     {
