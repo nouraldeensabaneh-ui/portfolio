@@ -1,1 +1,4 @@
 @import "tailwindcss";
+
+/* dark: werkt als <html> de klasse "dark" heeft (zie js/thema.js) */
+@custom-variant dark (&:where(.dark, .dark *));

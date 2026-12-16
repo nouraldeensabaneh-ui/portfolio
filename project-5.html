@@ -12,50 +12,56 @@
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
+    <script src="js/thema.js" defer></script>
 </head>
-<body>
+<body class="bg-slate-50 dark:bg-slate-950">
 
-    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-bold">Naar de inhoud</a>
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white dark:focus:bg-slate-800 focus:px-4 focus:py-2 focus:text-sm focus:font-bold">Naar de inhoud</a>
 
-    <div id="top" class="w-full min-h-screen flex flex-col text-slate-800">
+    <div id="top" class="w-full min-h-screen flex flex-col text-slate-800 dark:text-slate-200">
 
-        <header class="flex flex-wrap items-center justify-between gap-2 px-6 py-4 bg-white border-b border-slate-200">
-            <a href="index.html" class="flex items-center gap-2 text-xl font-bold tracking-tight hover:text-teal-700">
+        <header class="flex flex-wrap items-center justify-between gap-2 px-6 py-4 bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700">
+            <a href="index.html" class="flex items-center gap-2 text-xl font-bold tracking-tight hover:text-teal-700 dark:hover:text-teal-200">
                 <img src="images/logo.svg" alt="" width="32" height="32" class="w-8 h-8">
-                <span>Nouraldeen<span class="text-teal-700">.</span></span>
+                <span>Nouraldeen<span class="text-teal-700 dark:text-teal-300">.</span></span>
             </a>
+            <button type="button" id="thema-knop" aria-pressed="false" class="ml-auto flex items-center gap-2 cursor-pointer rounded-lg border border-slate-300 dark:border-slate-600 px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-700">
+                <svg class="dark:hidden" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                <svg class="hidden dark:inline" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                <span class="sr-only">Donkere modus</span>
+            </button>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class="md:hidden flex items-center gap-2 cursor-pointer rounded-lg border border-slate-300 px-3 py-2 text-sm hover:bg-slate-100">
+            <label for="menu-knop" class="md:hidden flex items-center gap-2 cursor-pointer rounded-lg border border-slate-300 dark:border-slate-600 px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-700">
                 <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
                 Menu
             </label>
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row gap-1 text-sm">
-                    <li><a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Home</a></li>
+                    <li><a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Home</a></li>
                     <li id="portfolio-menu-item" class="relative">
                         <div class="flex items-center">
-                            <a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Portfolio</a>
-                            <button type="button" id="submenu-knop" aria-expanded="false" aria-controls="submenu-projecten" class="flex flex-row-reverse items-center gap-1 rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">
+                            <a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Portfolio</a>
+                            <button type="button" id="submenu-knop" aria-expanded="false" aria-controls="submenu-projecten" class="flex flex-row-reverse items-center gap-1 rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">
                                 <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
                                 <span>Projecten</span>
                             </button>
                         </div>
-                        <ul id="submenu-projecten" hidden class="space-y-1 pl-4 md:absolute md:left-0 md:top-full md:z-20 md:w-72 md:rounded-lg md:border md:border-slate-200 md:bg-white md:p-2 md:shadow-lg">
-                            <li><a href="project-vlan-netwerk.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Bedrijfsnetwerk met VLAN's</a></li>
-                            <li><a href="project-2.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 2</a></li>
-                            <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 3</a></li>
-                            <li><a href="project-4.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 4</a></li>
-                            <li><a href="project-5.html" aria-current="page" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 5</a></li>
-                            <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 6</a></li>
+                        <ul id="submenu-projecten" hidden class="space-y-1 pl-4 md:absolute md:left-0 md:top-full md:z-20 md:w-72 md:rounded-lg md:border md:border-slate-200 md:dark:border-slate-700 md:bg-white md:dark:bg-slate-800 md:p-2 md:shadow-lg">
+                            <li><a href="project-vlan-netwerk.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Bedrijfsnetwerk met VLAN's</a></li>
+                            <li><a href="project-2.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Project 2</a></li>
+                            <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Project 3</a></li>
+                            <li><a href="project-4.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Project 4</a></li>
+                            <li><a href="project-5.html" aria-current="page" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Project 5</a></li>
+                            <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Project 6</a></li>
                         </ul>
                     </li>
-                    <li><a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Contact</a></li>
+                    <li><a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Contact</a></li>
                 </ul>
             </nav>
         </header>
 
-        <main id="inhoud" class="flex-1 bg-white p-6">
-            <a href="portfolio.html" class="inline-flex items-center gap-2 text-sm underline hover:text-teal-700">
+        <main id="inhoud" class="flex-1 bg-white dark:bg-slate-800 p-6">
+            <a href="portfolio.html" class="inline-flex items-center gap-2 text-sm underline hover:text-teal-700 dark:hover:text-teal-200">
                 <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
                 Terug naar het portfolio
             </a>

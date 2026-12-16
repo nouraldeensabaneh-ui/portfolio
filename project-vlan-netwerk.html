@@ -12,97 +12,103 @@
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
+    <script src="js/thema.js" defer></script>
 </head>
-<body>
+<body class="bg-slate-50 dark:bg-slate-950">
 
-    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-bold">Naar de inhoud</a>
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white dark:focus:bg-slate-800 focus:px-4 focus:py-2 focus:text-sm focus:font-bold">Naar de inhoud</a>
 
-    <div id="top" class="w-full min-h-screen flex flex-col text-slate-800">
+    <div id="top" class="w-full min-h-screen flex flex-col text-slate-800 dark:text-slate-200">
 
-        <header class="flex flex-wrap items-center justify-between gap-2 px-6 py-4 bg-white border-b border-slate-200">
-            <a href="index.html" class="flex items-center gap-2 text-xl font-bold tracking-tight hover:text-teal-700">
+        <header class="flex flex-wrap items-center justify-between gap-2 px-6 py-4 bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700">
+            <a href="index.html" class="flex items-center gap-2 text-xl font-bold tracking-tight hover:text-teal-700 dark:hover:text-teal-200">
                 <img src="images/logo.svg" alt="" width="32" height="32" class="w-8 h-8">
-                <span>Nouraldeen<span class="text-teal-700">.</span></span>
+                <span>Nouraldeen<span class="text-teal-700 dark:text-teal-300">.</span></span>
             </a>
+            <button type="button" id="thema-knop" aria-pressed="false" class="ml-auto flex items-center gap-2 cursor-pointer rounded-lg border border-slate-300 dark:border-slate-600 px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-700">
+                <svg class="dark:hidden" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                <svg class="hidden dark:inline" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                <span class="sr-only">Donkere modus</span>
+            </button>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class="md:hidden flex items-center gap-2 cursor-pointer rounded-lg border border-slate-300 px-3 py-2 text-sm hover:bg-slate-100">
+            <label for="menu-knop" class="md:hidden flex items-center gap-2 cursor-pointer rounded-lg border border-slate-300 dark:border-slate-600 px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-700">
                 <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
                 Menu
             </label>
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row gap-1 text-sm">
-                    <li><a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Home</a></li>
+                    <li><a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Home</a></li>
                     <li id="portfolio-menu-item" class="relative">
                         <div class="flex items-center">
-                            <a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Portfolio</a>
-                            <button type="button" id="submenu-knop" aria-expanded="false" aria-controls="submenu-projecten" class="flex flex-row-reverse items-center gap-1 rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">
+                            <a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Portfolio</a>
+                            <button type="button" id="submenu-knop" aria-expanded="false" aria-controls="submenu-projecten" class="flex flex-row-reverse items-center gap-1 rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">
                                 <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
                                 <span>Projecten</span>
                             </button>
                         </div>
-                        <ul id="submenu-projecten" hidden class="space-y-1 pl-4 md:absolute md:left-0 md:top-full md:z-20 md:w-72 md:rounded-lg md:border md:border-slate-200 md:bg-white md:p-2 md:shadow-lg">
-                            <li><a href="project-vlan-netwerk.html" aria-current="page" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Bedrijfsnetwerk met VLAN's</a></li>
-                            <li><a href="project-2.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 2</a></li>
-                            <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 3</a></li>
-                            <li><a href="project-4.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 4</a></li>
-                            <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 5</a></li>
-                            <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Project 6</a></li>
+                        <ul id="submenu-projecten" hidden class="space-y-1 pl-4 md:absolute md:left-0 md:top-full md:z-20 md:w-72 md:rounded-lg md:border md:border-slate-200 md:dark:border-slate-700 md:bg-white md:dark:bg-slate-800 md:p-2 md:shadow-lg">
+                            <li><a href="project-vlan-netwerk.html" aria-current="page" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Bedrijfsnetwerk met VLAN's</a></li>
+                            <li><a href="project-2.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Project 2</a></li>
+                            <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Project 3</a></li>
+                            <li><a href="project-4.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Project 4</a></li>
+                            <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Project 5</a></li>
+                            <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Project 6</a></li>
                         </ul>
                     </li>
-                    <li><a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 hover:text-teal-800">Contact</a></li>
+                    <li><a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-teal-50 dark:hover:bg-teal-900 hover:text-teal-800 dark:hover:text-teal-200">Contact</a></li>
                 </ul>
             </nav>
         </header>
 
-        <div class="flex flex-col md:flex-row flex-1 bg-white">
+        <div class="flex flex-col md:flex-row flex-1 bg-white dark:bg-slate-800">
 
             <main id="inhoud" class="flex-1 p-6">
-                <a href="portfolio.html" class="inline-flex items-center gap-2 text-sm underline hover:text-teal-700">
+                <a href="portfolio.html" class="inline-flex items-center gap-2 text-sm underline hover:text-teal-700 dark:hover:text-teal-200">
                     <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
                     Terug naar het portfolio
                 </a>
 
-                <p class="mt-6 w-fit rounded-full bg-teal-100 px-3 py-1 text-xs font-bold text-teal-800">Netwerken · Cisco</p>
+                <p class="mt-6 w-fit rounded-full bg-teal-100 dark:bg-teal-900 px-3 py-1 text-xs font-bold text-teal-800 dark:text-teal-100">Netwerken · Cisco</p>
                 <h1 class="mt-2 text-3xl font-bold tracking-tight">Bedrijfsnetwerk met VLAN's</h1>
                 <p class="mt-3 text-sm max-w-2xl leading-relaxed">Een klein bedrijf heeft drie afdelingen: administratie, verkoop en een gastennetwerk. Ze mogen niet zomaar aan elkaars toestellen. Voor dit labo ontwierp ik een netwerk waarin elke afdeling een eigen VLAN heeft, met een router die bepaalt welk verkeer tussen de VLAN's mag.</p>
 
                 <figure class="mt-6 max-w-3xl">
                     <img src="images/project-1.png" alt="Netwerkschema met een router, twee switches en drie VLAN's: VLAN 10 voor administratie, VLAN 20 voor verkoop en VLAN 30 voor gasten, elk met twee pc's en een printer. Onderaan een IP-plan met per VLAN het netwerk, de gateway en de DHCP-range." width="1200" height="675"
-                         class="w-full h-auto rounded-xl bg-slate-200 border border-slate-200">
-                    <figcaption class="mt-2 text-xs text-slate-500">Het netwerkschema met een kleur per VLAN, en het IP-plan met een subnet per afdeling.</figcaption>
+                         class="w-full h-auto rounded-xl bg-slate-200 dark:bg-slate-700 border border-slate-200 dark:border-slate-700">
+                    <figcaption class="mt-2 text-xs text-slate-500 dark:text-slate-400">Het netwerkschema met een kleur per VLAN, en het IP-plan met een subnet per afdeling.</figcaption>
                 </figure>
 
                 <section class="mt-8 max-w-2xl">
                     <h2 class="text-xl font-bold tracking-tight mb-3">Wat ik maakte</h2>
                     <ul class="space-y-3 text-sm">
                         <li class="flex gap-3">
-                            <svg aria-hidden="true" class="shrink-0 text-teal-700" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                            <svg aria-hidden="true" class="shrink-0 text-teal-700 dark:text-teal-300" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
                             <span>Een IP-plan met een apart subnet per afdeling, berekend met subnetting.</span>
                         </li>
                         <li class="flex gap-3">
-                            <svg aria-hidden="true" class="shrink-0 text-teal-700" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                            <svg aria-hidden="true" class="shrink-0 text-teal-700 dark:text-teal-300" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
                             <span>VLAN's en trunkpoorten op de switches, zodat elke poort bij de juiste afdeling hoort.</span>
                         </li>
                         <li class="flex gap-3">
-                            <svg aria-hidden="true" class="shrink-0 text-teal-700" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                            <svg aria-hidden="true" class="shrink-0 text-teal-700 dark:text-teal-300" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
                             <span>Routing tussen de VLAN's met router-on-a-stick, en DHCP zodat toestellen automatisch een adres krijgen.</span>
                         </li>
                         <li class="flex gap-3">
-                            <svg aria-hidden="true" class="shrink-0 text-teal-700" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                            <svg aria-hidden="true" class="shrink-0 text-teal-700 dark:text-teal-300" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
                             <span>Access control lists die het gastennetwerk afschermen van de rest van het bedrijf.</span>
                         </li>
                     </ul>
                 </section>
 
-                <section class="mt-8 max-w-2xl rounded-xl border border-amber-200 bg-amber-50 p-6">
+                <section class="mt-8 max-w-2xl rounded-xl border border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-950 p-6">
                     <h2 class="text-xl font-bold tracking-tight mb-3">Wat ik leerde</h2>
                     <p class="text-sm leading-relaxed">De meeste tijd ging niet naar het configureren, maar naar het zoeken waarom iets niet werkte. Met ping, traceroute en show-commando's leerde ik stap voor stap uitsluiten waar een fout zat: in de switch, in de trunk of in de router.</p>
                 </section>
             </main>
 
-            <aside class="md:w-1/4 p-6 bg-slate-50 border-t md:border-t-0 md:border-l border-slate-200">
+            <aside class="md:w-1/4 p-6 bg-slate-50 dark:bg-slate-900 border-t md:border-t-0 md:border-l border-slate-200 dark:border-slate-700">
                 <section class="mb-6">
-                    <h2 class="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">Projectinfo</h2>
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-teal-700 dark:text-teal-300 mb-2">Projectinfo</h2>
                     <dl class="text-sm space-y-2">
                         <div>
                             <dt class="font-bold">Soort</dt>
@@ -115,7 +121,7 @@
                     </dl>
                 </section>
                 <section>
-                    <h2 class="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">Technologieën</h2>
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-teal-700 dark:text-teal-300 mb-2">Technologieën</h2>
                     <ul class="list-disc list-inside marker:text-teal-600 text-sm space-y-1">
                         <li>Cisco Packet Tracer</li>
                         <li>Cisco IOS</li>

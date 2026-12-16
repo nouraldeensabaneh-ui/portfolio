@@ -1,6 +1,5 @@
 body {
     font-family: "Inter", system-ui, sans-serif;
-    background-color: #f8fafc;
 }
 
 nav a[aria-current="page"] {
@@ -21,5 +20,23 @@ nav a[aria-current="page"] {
 }
 
 footer :focus-visible {
+    outline-color: #fcd34d;
+}
+
+/* Donkere modus: kleuren die niet via een Tailwind-klasse komen */
+.dark {
+    color-scheme: dark;
+}
+
+.dark nav a[aria-current="page"] {
+    color: #5eead4;
+}
+
+.dark :focus-visible,
+.dark #menu-knop:focus-visible + label {
+    outline-color: #5eead4;
+}
+
+.dark footer :focus-visible {
     outline-color: #fcd34d;
 }

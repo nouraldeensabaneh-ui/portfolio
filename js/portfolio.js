@@ -6,6 +6,7 @@ function toonMelding(tekst, isFout) {
     melding.textContent = tekst;
     melding.hidden = false;
     melding.classList.toggle("text-red-700", isFout);
+    melding.classList.toggle("dark:text-red-400", isFout);
 }
 
 function maakKaartje(project) {
