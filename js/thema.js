@@ -6,8 +6,7 @@ function zetThema(thema) {
     themaKnop.setAttribute("aria-pressed", String(donker));
 }
 
-// Eerst kijken of de bezoeker al eerder een keuze maakte,
-// anders de instelling van het besturingssysteem volgen
+
 let gekozenThema = localStorage.getItem("thema");
 if (gekozenThema === null) {
     if (window.matchMedia("(prefers-color-scheme: dark)").matches) {

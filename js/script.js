@@ -20,7 +20,7 @@ knop.addEventListener("click", () => {
     }
 });
 
-// Escape sluit het submenu en zet de focus terug op de knop
+
 document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !submenu.hidden) {
         sluitSubmenu();
@@ -28,7 +28,7 @@ document.addEventListener("keydown", (event) => {
     }
 });
 
-// Het submenu sluit als de focus het menu-item verlaat
+
 menuItem.addEventListener("focusout", (event) => {
     if (!menuItem.contains(event.relatedTarget)) {
         sluitSubmenu();

@@ -1,6 +1,4 @@
-// AP Hogeschool, campus Ellermanstraat, Ellermanstraat 33, 2060 Antwerpen
-// Coördinaten zijn bij benadering: controleer ze op openstreetmap.org
-// (rechtsklik op de juiste plek, "Toon adres" of "Show address") en pas ze zo nodig aan.
+
 const breedtegraad = 51.2312;
 const lengtegraad = 4.4172;
 
